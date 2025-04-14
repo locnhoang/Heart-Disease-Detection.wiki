@@ -8,7 +8,7 @@ This page summarizes the data insights when performing exploratory data analysis
 ### Feature Distribution
 * Age: Rightly skewed, majority patients roughly clustered between the ages of 40-60
 * Sex: More males than females in the dataset (~68% of patients are males)
-      * Heart disease is more apparent in males
+--> Heart disease is more apparent in males
 * Chest Pain Type (cp): cp=0 (typical angina) was the most common while cp=3 (asymptomatic) was the least
 * Fasting Blood Sugar (fbs): Majority of patients had fbs=0 (normal)
 * Resting ECG (restecg): Most patients had restecg=0 (normal ECG); restecg=2 was rare
