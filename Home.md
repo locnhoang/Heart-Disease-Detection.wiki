@@ -30,11 +30,6 @@ This project aims to explore clinical features related to heart disease and deve
 - Correlation heatmaps
 - Tab chart summaries
 
-### 🧠 [Key Insights & Recommendations](./Key-Insights)
-- Most predictive features
-- Issues with specific subgroups
-- Feature engineering ideas
-
 ---
 
 ## 📑 Dataset Info
