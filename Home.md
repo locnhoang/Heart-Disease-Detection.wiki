@@ -42,10 +42,11 @@ This project aims to explore clinical features related to heart disease and deve
 
 ## Author
 
-**Loc Hoang**
-University of Connecticut 
-Data Science & Engineering Major + Business Analytics Minor
+**Loc Hoang**  
+University of Connecticut  
+Data Science Engineering Major & Business Analytics Minor  
 Email: loc.hoang@uconn.edu
+
 
 ---
 
