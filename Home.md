@@ -12,7 +12,7 @@ This project aims to explore clinical features related to heart disease and deve
 
 ## 📂 Wiki Sections
 
-### 🔍 [Exploratory Data Analysis (EDA)](./EDA-Summary-Wiki)
+### 🔍 [Exploratory Data Analysis (EDA)](./Exploratory-Data-Analysis-Results)
 - Distribution of features
 - Categorical variable tabulations
 - Target analysis and correlation
