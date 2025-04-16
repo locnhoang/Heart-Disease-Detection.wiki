@@ -3,7 +3,10 @@ This page summarizes the data insights when performing exploratory data analysis
 ***
 
 ### Dataset Overview
-* This dataset includes clinical data related to heart disease diagnosis
+- **1025 Rows**: The dataset contains 1025 rows of patient data.
+- **723 Duplicate Rows**: A significant number of duplicate rows were detected during the data cleaning process.
+- **No Null Rows**: The dataset does not contain any missing values, which is ideal for modeling.
+- **302 Unique Rows**: After removing duplicates, there are 302 unique rows. Removing duplicates encourages the model to remove bias and ultimately improve the model's performance.
 * Key features in this dataset include: 
   - `age` – patient’s age in years  
   - `sex` – biological sex (1 = male; 0 = female)  
