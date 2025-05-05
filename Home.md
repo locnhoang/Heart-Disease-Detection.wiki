@@ -24,12 +24,6 @@ This project aims to explore clinical features related to heart disease and deve
 - Error analysis
 - Insights from logistic regression coefficients
 
-###  [Visualizations](./Visualizations)
-- Feature distributions
-- Target-by-feature line plots
-- Correlation heatmaps
-- Tab chart summaries
-
 ---
 
 ##  Dataset Info
