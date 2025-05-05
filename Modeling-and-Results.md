@@ -1,3 +1,46 @@
+### Train / Test Split Strategy
+The dataset was split into an **80/20 training and testing set** using stratified sampling on the target variable to preserve class balance.
+
+- **Training set**: 80% of the cleaned data (~241 observations)
+- **Test set**: 20% (~61 observations)
+- **Stratification**: Ensured the proportion of heart disease vs. non-disease was consistent across both sets
+
+### Model performance metrics
+- **Accuracy**: Overall proportion of correct predictions
+- **Precision**: Proportion of positive predictions that are actually positive
+- **Recall (Sensitivity)**: Proportion of actual positives correctly identified
+- **F1-Score**: Mean of precision and recall
+- **AUC (Area Under Curve)**: Ranking capability of classifier
+
+Logistic Regression (Full Features)
+- **Accuracy**: 0.852
+- **Precision (0 / 1)**: 0.87 / 0.84  
+- **Recall (0 / 1)**: 0.78 / 0.90  
+- **F1-Score (0 / 1)**: 0.82 / 0.87  
+
+Logistic Regression (Select Features)
+- **Accuracy**: 0.868
+- **Precision (0 / 1)**: 0.89 / 0.85
+- **Recall (0 / 1)**: 0.78 / 0.93
+- **F1-Score (0 / 1)**: 0.83 / 0.89
+- **AUC**: 0.89  
+
+Support Vector Machine (Full Features)
+- **Accuracy**: 0.786
+- **Precision (0 / 1)**: 0.83 / 0.73  
+- **Recall (0 / 1)**: 0.68 / 0.89  
+- **F1-Score (0 / 1)**: 0.75 / 0.80  
+
+Support Vector Machine (Select Features)
+- **Accuracy**: 0.852
+- **Precision (0 / 1)**: 0.91 / 0.81
+- **Recall (0 / 1)**: 0.75 / 0.89
+- **F1-Score (0 / 1)**: 0.82 / 0.85
+- **AUC**: 0.87  
+
+Although, logistic regression ultimately outperformed the support vector machine model. The support vector machine significantly became a more competitive model after fine tuning features.
+
+
 ### Train vs Test Error Analysis via Tabulation Charts
 **`cp`** 
  - `cp=3` acquired the highest error in both train and test sets 
