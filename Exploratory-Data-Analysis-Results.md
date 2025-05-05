@@ -42,13 +42,3 @@ This page summarizes the data insights when performing exploratory data analysis
 * Strongest positive correlation with heart disease: cp , thalach, slope
 * Negative correlation with heart disease: exang, ca, oldpeak 
 * Many features showed weak-to-moderate correlation with each other, suggesting multivariate patterns
-
-*** 
-
-### Tabulation Charts (Categorical)
-* For each categorical variable, actual vs. predicted variables and error rates were analyzed 
-
-
-
-
-
